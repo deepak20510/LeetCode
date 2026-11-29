@@ -731,6 +731,10 @@
     "Math",
     "Recursion"
   ],
+  "process-restricted-friend-requests": [
+    "Graph Theory",
+    "Union-Find"
+  ],
   "process-tasks-using-servers": [
     "Array",
     "Heap (Priority Queue)"
