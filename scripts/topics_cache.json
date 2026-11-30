@@ -14,6 +14,11 @@
     "Math",
     "Recursion"
   ],
+  "apply-discount-every-n-orders": [
+    "Array",
+    "Design",
+    "Hash Table"
+  ],
   "apply-operations-on-array-to-maximize-sum-of-squares": [
     "Array",
     "Bit Manipulation",
