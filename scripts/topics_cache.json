@@ -860,6 +860,15 @@
     "Array",
     "Math"
   ],
+  "smallest-string-with-swaps": [
+    "Array",
+    "Breadth-First Search",
+    "Depth-First Search",
+    "Hash Table",
+    "Sorting",
+    "String",
+    "Union-Find"
+  ],
   "sort-colors": [
     "Array",
     "Bubble Sort",
