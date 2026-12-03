@@ -876,6 +876,13 @@
     "Sorting",
     "Two Pointers"
   ],
+  "sort-items-by-groups-respecting-dependencies": [
+    "Breadth-First Search",
+    "Depth-First Search",
+    "Directed Acyclic Graph",
+    "Graph Theory",
+    "Topological Sort"
+  ],
   "split-array-largest-sum": [
     "Array",
     "Binary Search",
