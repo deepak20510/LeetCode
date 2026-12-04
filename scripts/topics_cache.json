@@ -301,6 +301,10 @@
     "Math",
     "Segment Tree"
   ],
+  "first-matching-character-from-both-ends": [
+    "String",
+    "Two Pointers"
+  ],
   "fruit-into-baskets": [
     "Array",
     "Hash Table",
