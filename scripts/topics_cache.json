@@ -781,6 +781,11 @@
     "Stack",
     "String"
   ],
+  "resulting-string-after-adjacent-removals": [
+    "Simulation",
+    "Stack",
+    "String"
+  ],
   "reverse-linked-list": [
     "Linked List",
     "Recursion"
