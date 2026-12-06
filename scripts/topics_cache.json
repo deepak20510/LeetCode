@@ -985,6 +985,14 @@
     "Hash Table",
     "Recursion"
   ],
+  "valid-arrangement-of-pairs": [
+    "Array",
+    "Depth-First Search",
+    "Eulerian Circuit",
+    "Eulerian Path",
+    "Graph Theory",
+    "Semi-Eulerian Graph"
+  ],
   "valid-palindrome": [
     "String",
     "Two Pointers"
