@@ -544,6 +544,10 @@
     "Stack",
     "String"
   ],
+  "minimum-average-difference": [
+    "Array",
+    "Prefix Sum"
+  ],
   "minimum-changes-to-make-k-semi-palindromes": [
     "Dynamic Programming",
     "String",
