@@ -420,6 +420,12 @@
     "Hash Table",
     "Sorting"
   ],
+  "match-substring-after-replacement": [
+    "Array",
+    "Hash Table",
+    "String",
+    "String Matching"
+  ],
   "max-consecutive-ones": [
     "Array"
   ],
