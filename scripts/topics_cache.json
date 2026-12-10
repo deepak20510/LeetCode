@@ -796,6 +796,11 @@
     "Stack",
     "String"
   ],
+  "replace-elements-in-an-array": [
+    "Array",
+    "Hash Table",
+    "Simulation"
+  ],
   "resulting-string-after-adjacent-removals": [
     "Simulation",
     "Stack",
