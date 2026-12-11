@@ -946,6 +946,10 @@
     "Hash Table",
     "Sliding Window"
   ],
+  "subsequence-after-one-replacement": [
+    "String",
+    "Two Pointers"
+  ],
   "sum-of-sortable-integers": [
     "Array",
     "Enumeration",
