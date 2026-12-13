@@ -796,6 +796,9 @@
     "Stack",
     "String"
   ],
+  "replace-all-digits-with-characters": [
+    "String"
+  ],
   "replace-elements-in-an-array": [
     "Array",
     "Hash Table",
