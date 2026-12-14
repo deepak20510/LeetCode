@@ -174,6 +174,11 @@
     "Math",
     "String"
   ],
+  "count-fertile-pyramids-in-a-land": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
   "count-islands-with-total-value-divisible-by-k": [
     "Array",
     "Breadth-First Search",
