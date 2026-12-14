@@ -509,6 +509,12 @@
     "Prefix Sum",
     "Sliding Window"
   ],
+  "maximum-product-of-three-elements-after-one-replacement": [
+    "Array",
+    "Greedy",
+    "Math",
+    "Sorting"
+  ],
   "maximum-score-of-non-overlapping-intervals": [
     "Array",
     "Binary Search",
