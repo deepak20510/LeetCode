@@ -397,6 +397,10 @@
     "Hash Table",
     "Union-Find"
   ],
+  "longest-non-decreasing-subarray-after-replacing-at-most-one-element": [
+    "Array",
+    "Dynamic Programming"
+  ],
   "longest-repeating-character-replacement": [
     "Hash Table",
     "Sliding Window",
