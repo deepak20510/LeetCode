@@ -392,6 +392,10 @@
     "Linked List",
     "Two Pointers"
   ],
+  "longest-arithmetic-sequence-after-changing-at-most-one-element": [
+    "Array",
+    "Enumeration"
+  ],
   "longest-consecutive-sequence": [
     "Array",
     "Hash Table",
