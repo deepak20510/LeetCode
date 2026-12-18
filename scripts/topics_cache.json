@@ -588,6 +588,12 @@
     "Greedy",
     "Math"
   ],
+  "minimum-cost-to-divide-array-into-subarrays": [
+    "Array",
+    "Dynamic Programming",
+    "Li Chao Tree",
+    "Prefix Sum"
+  ],
   "minimum-insertions-to-balance-a-parentheses-string": [
     "Bracket Sequences",
     "Greedy",
