@@ -125,6 +125,11 @@
   "check-if-array-is-sorted-and-rotated": [
     "Array"
   ],
+  "check-if-string-is-a-prefix-of-array": [
+    "Array",
+    "String",
+    "Two Pointers"
+  ],
   "check-if-there-is-a-valid-parentheses-string-path": [
     "Array",
     "Bracket Sequences",
