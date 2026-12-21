@@ -122,6 +122,10 @@
   "check-if-all-as-appears-before-all-bs": [
     "String"
   ],
+  "check-if-an-original-string-exists-given-two-encoded-strings": [
+    "Dynamic Programming",
+    "String"
+  ],
   "check-if-array-is-sorted-and-rotated": [
     "Array"
   ],
