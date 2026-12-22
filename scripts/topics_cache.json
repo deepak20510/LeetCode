@@ -603,6 +603,13 @@
     "Li Chao Tree",
     "Prefix Sum"
   ],
+  "minimum-deletions-for-at-most-k-distinct-characters": [
+    "Counting",
+    "Greedy",
+    "Hash Table",
+    "Sorting",
+    "String"
+  ],
   "minimum-insertions-to-balance-a-parentheses-string": [
     "Bracket Sequences",
     "Greedy",
