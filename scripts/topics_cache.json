@@ -111,6 +111,10 @@
     "Stack",
     "String"
   ],
+  "bulb-switcher": [
+    "Brainteaser",
+    "Math"
+  ],
   "calculate-digit-sum-of-a-string": [
     "Simulation",
     "String"
