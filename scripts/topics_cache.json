@@ -115,6 +115,12 @@
     "Brainteaser",
     "Math"
   ],
+  "bulb-switcher-ii": [
+    "Bit Manipulation",
+    "Breadth-First Search",
+    "Depth-First Search",
+    "Math"
+  ],
   "calculate-digit-sum-of-a-string": [
     "Simulation",
     "String"
