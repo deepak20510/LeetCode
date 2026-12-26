@@ -1037,6 +1037,12 @@
     "Depth-First Search",
     "Tree"
   ],
+  "toggle-light-bulbs": [
+    "Array",
+    "Hash Table",
+    "Simulation",
+    "Sorting"
+  ],
   "total-appeal-of-a-string": [
     "Dynamic Programming",
     "Hash Table",
