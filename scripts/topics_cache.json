@@ -1048,6 +1048,11 @@
     "Hash Table",
     "String"
   ],
+  "traffic-signal-color": [
+    "Math",
+    "Simulation",
+    "String"
+  ],
   "trapping-rain-water": [
     "Array",
     "Dynamic Programming",
