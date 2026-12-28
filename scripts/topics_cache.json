@@ -626,6 +626,10 @@
     "Stack",
     "String"
   ],
+  "minimum-lights-to-illuminate-a-road": [
+    "Array",
+    "Prefix Sum"
+  ],
   "minimum-moves-to-equal-array-elements": [
     "Array",
     "Math"
