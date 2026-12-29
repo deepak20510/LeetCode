@@ -548,6 +548,14 @@
     "Math",
     "Sorting"
   ],
+  "maximum-profit-from-valid-topological-order-in-dag": [
+    "Array",
+    "Bit Manipulation",
+    "Bitmask",
+    "Dynamic Programming",
+    "Graph Theory",
+    "Topological Sort"
+  ],
   "maximum-score-of-non-overlapping-intervals": [
     "Array",
     "Binary Search",
