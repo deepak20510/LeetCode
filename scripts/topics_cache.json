@@ -385,6 +385,12 @@
     "Array",
     "Binary Search"
   ],
+  "kth-distinct-string-in-an-array": [
+    "Array",
+    "Counting",
+    "Hash Table",
+    "String"
+  ],
   "kth-missing-positive-number": [
     "Array",
     "Binary Search"
