@@ -2,25 +2,25 @@
 
 A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 and tracked with GitHub Actions.
 
-![Solved](https://img.shields.io/badge/Solved-215-blue) ![Easy](https://img.shields.io/badge/Easy-69-brightgreen) ![Medium](https://img.shields.io/badge/Medium-109-yellow) ![Hard](https://img.shields.io/badge/Hard-37-red)
+![Solved](https://img.shields.io/badge/Solved-216-blue) ![Easy](https://img.shields.io/badge/Easy-70-brightgreen) ![Medium](https://img.shields.io/badge/Medium-109-yellow) ![Hard](https://img.shields.io/badge/Hard-37-red)
 
-![Current Streak](https://img.shields.io/badge/Current%20Streak-11%20days-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-65%20days-purple)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-12%20days-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-65%20days-purple)
 
 ## 📊 Progress
 
-**Goal: 215 / 150 problems (100%)**
+**Goal: 216 / 150 problems (100%)**
 
 `████████████████████`
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 69 |
+| 🟢 Easy | 70 |
 | 🟡 Medium | 109 |
 | 🔴 Hard | 37 |
 
 ## 🔥 Solution Streak
 
-- **Current streak:** 11 days
+- **Current streak:** 12 days
 - **Longest streak:** 65 days
 
 > Streaks are calculated from Git commit dates associated with problem folders.
@@ -29,6 +29,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 
 | # | Problem | Difficulty | Language | Solution | Solved |
 |---:|---|---|---|---|---|
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) | Jan 01, 2027 |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1791-find-center-of-star-graph) | Dec 31, 2026 |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2053-kth-distinct-string-in-an-array) | Dec 30, 2026 |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag) | Dec 29, 2026 |
@@ -38,12 +39,12 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0672-bulb-switcher-ii) | Dec 25, 2026 |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0319-bulb-switcher) | Dec 24, 2026 |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2262-total-appeal-of-a-string) | Dec 23, 2026 |
-| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters) | Dec 22, 2026 |
 
 ## 📅 Monthly Progress
 
 | Month | Problems Solved |
 |---|---:|
+| January 2027 | 1 |
 | December 2026 | 30 |
 | November 2026 | 43 |
 | October 2026 | 52 |
@@ -127,6 +128,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0238-product-of-array-except-self) |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0239-sliding-window-maximum) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0240-search-a-2d-matrix-ii) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0283-move-zeroes) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0287-find-the-duplicate-number) |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0292-nim-game) |
@@ -305,6 +307,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0225-implement-stack-using-queues) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0232-implement-queue-using-stacks) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0234-palindrome-linked-list) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0283-move-zeroes) |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0292-nim-game) |
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0455-assign-cookies) |
@@ -888,7 +891,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals) |
 
-### Binary Search (27)
+### Binary Search (28)
 
 | # | Problem | Difficulty | Language | Solution |
 |---:|---|---|---|---|
@@ -902,6 +905,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0162-find-peak-element) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0240-search-a-2d-matrix-ii) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0287-find-the-duplicate-number) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0410-split-array-largest-sum) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0540-single-element-in-a-sorted-array) |
@@ -1494,6 +1498,12 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | # | Problem | Difficulty | Language | Solution |
 |---:|---|---|---|---|
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1201-ugly-number-iii) |
+
+### Interactive (1)
+
+| # | Problem | Difficulty | Language | Solution |
+|---:|---|---|---|---|
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) |
 
 ### Knapsack Problem (1)
 

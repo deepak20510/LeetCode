@@ -334,6 +334,10 @@
     "Math",
     "Segment Tree"
   ],
+  "first-bad-version": [
+    "Binary Search",
+    "Interactive"
+  ],
   "first-matching-character-from-both-ends": [
     "String",
     "Two Pointers"
