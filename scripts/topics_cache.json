@@ -947,6 +947,10 @@
     "Array",
     "Binary Search"
   ],
+  "second-largest-digit-in-a-string": [
+    "Hash Table",
+    "String"
+  ],
   "set-matrix-zeroes": [
     "Array",
     "Hash Table",

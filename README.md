@@ -2,25 +2,25 @@
 
 A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 and tracked with GitHub Actions.
 
-![Solved](https://img.shields.io/badge/Solved-216-blue) ![Easy](https://img.shields.io/badge/Easy-70-brightgreen) ![Medium](https://img.shields.io/badge/Medium-109-yellow) ![Hard](https://img.shields.io/badge/Hard-37-red)
+![Solved](https://img.shields.io/badge/Solved-217-blue) ![Easy](https://img.shields.io/badge/Easy-71-brightgreen) ![Medium](https://img.shields.io/badge/Medium-109-yellow) ![Hard](https://img.shields.io/badge/Hard-37-red)
 
-![Current Streak](https://img.shields.io/badge/Current%20Streak-12%20days-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-65%20days-purple)
+![Current Streak](https://img.shields.io/badge/Current%20Streak-13%20days-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-65%20days-purple)
 
 ## 📊 Progress
 
-**Goal: 216 / 150 problems (100%)**
+**Goal: 217 / 150 problems (100%)**
 
 `████████████████████`
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 70 |
+| 🟢 Easy | 71 |
 | 🟡 Medium | 109 |
 | 🔴 Hard | 37 |
 
 ## 🔥 Solution Streak
 
-- **Current streak:** 12 days
+- **Current streak:** 13 days
 - **Longest streak:** 65 days
 
 > Streaks are calculated from Git commit dates associated with problem folders.
@@ -29,6 +29,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 
 | # | Problem | Difficulty | Language | Solution | Solved |
 |---:|---|---|---|---|---|
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1796-second-largest-digit-in-a-string) | Jan 02, 2027 |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0278-first-bad-version) | Jan 01, 2027 |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1791-find-center-of-star-graph) | Dec 31, 2026 |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2053-kth-distinct-string-in-an-array) | Dec 30, 2026 |
@@ -38,13 +39,12 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/solutions/8661744/0ms-beats-10000-easy-approach-c-java-jav-ibh2/?envType=daily-question&envId=2026-12-26) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3842-toggle-light-bulbs) | Dec 26, 2026 |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0672-bulb-switcher-ii) | Dec 25, 2026 |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/0319-bulb-switcher) | Dec 24, 2026 |
-| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2262-total-appeal-of-a-string) | Dec 23, 2026 |
 
 ## 📅 Monthly Progress
 
 | Month | Problems Solved |
 |---|---:|
-| January 2027 | 1 |
+| January 2027 | 2 |
 | December 2026 | 30 |
 | November 2026 | 43 |
 | October 2026 | 52 |
@@ -195,6 +195,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 1658 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero) |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1791-find-center-of-star-graph) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1796-second-largest-digit-in-a-string) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1844-replace-all-digits-with-characters) |
 | 1882 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1882-process-tasks-using-servers) |
@@ -325,6 +326,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses) |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1791-find-center-of-star-graph) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1796-second-largest-digit-in-a-string) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1844-replace-all-digits-with-characters) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2053-kth-distinct-string-in-an-array) |
@@ -641,7 +643,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road) |
 
-### String (44)
+### String (45)
 
 | # | Problem | Difficulty | Language | Solution |
 |---:|---|---|---|---|
@@ -666,6 +668,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 1520 | [Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings) |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1796-second-largest-digit-in-a-string) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1844-replace-all-digits-with-characters) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array) |
@@ -690,7 +693,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/3983-subsequence-after-one-replacement) |
 
-### Hash Table (43)
+### Hash Table (44)
 
 | # | Problem | Difficulty | Language | Solution |
 |---:|---|---|---|---|
@@ -722,6 +725,7 @@ A collection of my LeetCode solutions, automatically synced using LeetHub-3.0 an
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | 1520 | [Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings) |
 | 1658 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1796-second-largest-digit-in-a-string) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string) | 🟡 Medium | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | 🟢 Easy | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2053-kth-distinct-string-in-an-array) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | 🔴 Hard | Java | [View Solution](https://github.com/deepak20510/LeetCode/tree/main/2262-total-appeal-of-a-string) |
